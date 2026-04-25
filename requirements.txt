@@ -1,0 +1,8 @@
+flask
+numpy==1.26.4
+pillow==10.3.0
+torch --index-url https://download.pytorch.org/whl/cpu
+transformers==4.41.2
+sentencepiece
+pymupdf
+fpdf
